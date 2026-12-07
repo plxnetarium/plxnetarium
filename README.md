@@ -64,9 +64,19 @@ CompTIA Security+ certification.
 </tr>
 </table>
 
-#### Toolkit
+#### // SECURITY TOOLKIT
 
-<img src="https://img.shields.io/badge/JavaScript-0b0d18?style=flat-square&logo=javascript&logoColor=ff8a3d" /> <img src="https://img.shields.io/badge/Python-0b0d18?style=flat-square&logo=python&logoColor=ff8a3d" /> <img src="https://img.shields.io/badge/React-0b0d18?style=flat-square&logo=react&logoColor=ff8a3d" /> <img src="https://img.shields.io/badge/Node.js-0b0d18?style=flat-square&logo=nodedotjs&logoColor=ff8a3d" /> <img src="https://img.shields.io/badge/Express-0b0d18?style=flat-square&logo=express&logoColor=ff8a3d" /> <img src="https://img.shields.io/badge/MongoDB-0b0d18?style=flat-square&logo=mongodb&logoColor=ff8a3d" /> <img src="https://img.shields.io/badge/HTML-0b0d18?style=flat-square&logo=html5&logoColor=ff8a3d" /> <img src="https://img.shields.io/badge/CSS-0b0d18?style=flat-square&logo=css&logoColor=ff8a3d" /> <img src="https://img.shields.io/badge/Git-0b0d18?style=flat-square&logo=git&logoColor=ff8a3d" />
+**Network Security:**<br />
+<img src="https://img.shields.io/badge/Suricata-0b0d18?style=flat-square" /> <img src="https://img.shields.io/badge/Aircrack--ng-0b0d18?style=flat-square" /> <img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-0b0d18?style=flat-square&logo=cisco&logoColor=ff8a3d" />
+
+**Cloud & Infrastructure:**<br />
+<img src="https://img.shields.io/badge/AWS-0b0d18?style=flat-square" /> <img src="https://img.shields.io/badge/Lambda-0b0d18?style=flat-square" /> <img src="https://img.shields.io/badge/SageMaker-0b0d18?style=flat-square" /> <img src="https://img.shields.io/badge/CloudWatch-0b0d18?style=flat-square" />
+
+**Security Research & Data Analysis:**<br />
+<img src="https://img.shields.io/badge/Python-0b0d18?style=flat-square&logo=python&logoColor=ff8a3d" /> <img src="https://img.shields.io/badge/Scikit--learn-0b0d18?style=flat-square&logo=scikitlearn&logoColor=ff8a3d" /> <img src="https://img.shields.io/badge/Pandas-0b0d18?style=flat-square&logo=pandas&logoColor=ff8a3d" /> <img src="https://img.shields.io/badge/NumPy-0b0d18?style=flat-square&logo=numpy&logoColor=ff8a3d" /> <img src="https://img.shields.io/badge/Google%20Colab-0b0d18?style=flat-square&logo=googlecolab&logoColor=ff8a3d" />
+
+**Development:**<br />
+<img src="https://img.shields.io/badge/JavaScript-0b0d18?style=flat-square&logo=javascript&logoColor=ff8a3d" /> <img src="https://img.shields.io/badge/TypeScript-0b0d18?style=flat-square&logo=typescript&logoColor=ff8a3d" /> <img src="https://img.shields.io/badge/React-0b0d18?style=flat-square&logo=react&logoColor=ff8a3d" /> <img src="https://img.shields.io/badge/Node.js-0b0d18?style=flat-square&logo=nodedotjs&logoColor=ff8a3d" /> <img src="https://img.shields.io/badge/Express-0b0d18?style=flat-square&logo=express&logoColor=ff8a3d" /> <img src="https://img.shields.io/badge/PostgreSQL-0b0d18?style=flat-square&logo=postgresql&logoColor=ff8a3d" /> <img src="https://img.shields.io/badge/Git-0b0d18?style=flat-square&logo=git&logoColor=ff8a3d" />
 
 <code>// AREAS OF INTEREST</code><br />
 <sub>Application Security · Threat Intelligence · Network Security · Cloud Security · OSINT · SIEM</sub>
