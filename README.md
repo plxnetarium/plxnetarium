@@ -20,9 +20,8 @@ ICT (Cybersecurity) graduate interested in application security, threat intellig
 network security, and cloud technologies. I like understanding what's happening beneath
 the surface, investigating how systems fail, and building things with security in mind.
 
-**Currently…** taking General Assembly's Software Engineering course, studying for my
-CompTIA Security+ certification, building a MERN-based SIEM, and leveling up in cloud security.
-Just another side quest in the attack surface.
+**Currently…** taking General Assembly's Software Engineering course and studying for my
+CompTIA Security+ certification.
 
 </td>
 <td width="35%" align="center">
